@@ -118,8 +118,12 @@
       <br>Linux
     </td>
      <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="linu" />
+        <img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="windows" />
       <br>Windows
+    </td>    
+     <td align="center" width="100">
+        <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="vercel" />
+      <br>Vercel
     </td>          
  </tr>
 </table>
